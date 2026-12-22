@@ -48,3 +48,5 @@
 
 - 2026-12-21 auto_reseed: FAILED 404 Client Error: Not Found for url: https://us-central1-aiplatform.googleapis.com/v1/projects/somios-content-system/locations/us-central1/publishers/google/models/gemini-3.5-flash:generateContent
 
+- 2026-12-22 auto_reseed: FAILED 404 Client Error: Not Found for url: https://us-central1-aiplatform.googleapis.com/v1/projects/somios-content-system/locations/us-central1/publishers/google/models/gemini-3.5-flash:generateContent
+
